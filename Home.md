@@ -1,8 +1,8 @@
-Welcome to the reins wiki!
+Welcome to the peachwiki!
 
 # for Users
 
-reinsをご利用いただきありがとうございます！（Thanks for your using!）  
+peachをご利用いただきありがとうございます！（Thanks for your using!）  
 （対応できるかは置いておいて）質問、要望、バグ報告はIssuesからお願いします。
 
 ### バグについて
